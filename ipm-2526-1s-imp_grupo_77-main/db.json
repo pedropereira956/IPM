@@ -1,0 +1,477 @@
+{
+  "cities": [
+    {
+      "id": "lisboa",
+      "name": "Lisboa",
+      "image": "/mapas/lisboa.jpg",
+      "description": "Alta pressão turística em zonas históricas. O preço médio subiu consideravelmente."
+    },
+    {
+      "id": "porto",
+      "name": "Porto",
+      "image": "/mapas/porto.jpg",
+      "description": "Crescimento sustentado na Baixa e Ribeira, impulsionando a reabilitação urbana."
+    },
+    {
+      "id": "madrid",
+      "name": "Madrid",
+      "image": "/mapas/madrid.jpg",
+      "description": "Regulação rigorosa no centro. Grande oferta de apartamentos inteiros."
+    },
+    {
+      "id": "paris",
+      "name": "Paris",
+      "image": "/mapas/paris.jpg",
+      "description": "Mercado maduro e altamente regulado. Preços por noite são os mais elevados."
+    },
+    {
+      "id": "londres",
+      "name": "Londres",
+      "image": "/mapas/londres.jpg",
+      "description": "Dispersão geográfica grande, com muita oferta de quartos privados."
+    },
+    {
+      "id": "nova-iorque",
+      "name": "Nova Iorque",
+      "image": "/mapas/nova-york.jpg",
+      "description": "Novas leis de 2024 restringiram severamente os alugueres de curta duração."
+    }
+  ],
+  "dashboard": [
+    {
+      "cityId": "lisboa",
+      "cityName": "Lisboa",
+      "zones": ["Alfama", "Baixa", "Bairro Alto", "Chiado", "Mouraria", "Belém", "Parque das Nações"],
+      "kpis": {
+        "totalListings": 24601,
+        "avgPrice": 208,
+        "occupancyRate": 95.3,
+        "growthRate": "+15%",
+        "reviews": "40 k"
+      },
+      "alerts": [
+        "82 propriedades com mais de 300 dias de ocupação/ano!",
+        "Preço médio aumentou 12% no último trimestre em Cascais!"
+      ],
+      "charts": {
+        "occupancy": [3000, 4100, 3500, 5000, 6200, 7800, 9100, 8500, 6000, 4500, 4000, 5100],
+        "nights": [5000, 8000, 7500, 4000, 2000, 1000, 3000, 1500, 500],
+        "topZonas": {
+          "labels": ["Alfama", "Baixa", "Bairro Alto", "Chiado", "Av. Liberdade"],
+          "data": [1420, 1150, 895, 745, 610]
+        },
+        "distribution": [18236, 6020, 144, 201],
+        "priceVsOccupancy": [
+          { "x": 50, "y": 65 }, { "x": 80, "y": 75 }, { "x": 100, "y": 80 }, { "x": 120, "y": 60 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [38.716, -9.14], "price": 120 },
+          { "id": 2, "coords": [38.715, -9.138], "price": 95 }
+        ]
+      }
+    },
+    {
+      "cityId": "porto",
+      "cityName": "Porto",
+      "zones": ["Ribeira", "Baixa", "Cedofeita", "Boavista", "Foz do Douro", "Bonfim"],
+      "kpis": {
+        "totalListings": 10500,
+        "avgPrice": 145,
+        "occupancyRate": 82.1,
+        "growthRate": "+8%",
+        "reviews": "22 k"
+      },
+      "alerts": [
+        "Nova regulação na zona da Ribeira entra em vigor.",
+        "Aumento de procura na zona de Boavista."
+      ],
+      "charts": {
+        "occupancy": [2000, 2500, 3000, 4000, 5000, 6500, 8000, 8200, 6000, 4000, 3000, 3500],
+        "nights": [2000, 4000, 3000, 1000, 500, 200, 800, 400, 100],
+        "topZonas": {
+          "labels": ["Ribeira", "Baixa", "Cedofeita", "Boavista", "Foz"],
+          "data": [950, 800, 600, 400, 350]
+        },
+        "distribution": [7500, 2800, 100, 100],
+        "priceVsOccupancy": [
+           { "x": 60, "y": 70 }, { "x": 90, "y": 60 }, { "x": 130, "y": 85 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [41.149, -8.611], "price": 100 },
+          { "id": 2, "coords": [41.157, -8.629], "price": 150 }
+        ]
+      }
+    },
+    {
+      "cityId": "madrid",
+      "cityName": "Madrid",
+      "zones": ["Centro", "Salamanca", "Chamberí", "Malasaña", "La Latina", "Retiro"],
+      "kpis": {
+        "totalListings": 18200,
+        "avgPrice": 160,
+        "occupancyRate": 78.5,
+        "growthRate": "+5%",
+        "reviews": "35 k"
+      },
+      "alerts": [
+        "Restrições a novos registos no distrito Centro.",
+        "Grande procura por estúdios em Malasaña."
+      ],
+      "charts": {
+        "occupancy": [2500, 3000, 4000, 5500, 6000, 5800, 4500, 3000, 5000, 6000, 4500, 4000],
+        "nights": [1000, 3000, 5000, 4000, 2000, 1000, 1500, 500, 200],
+        "topZonas": {
+          "labels": ["Centro", "Salamanca", "Malasaña", "Chamberí", "La Latina"],
+          "data": [3000, 2500, 1800, 1500, 1200]
+        },
+        "distribution": [12000, 5000, 200, 1000],
+        "priceVsOccupancy": [
+           { "x": 80, "y": 70 }, { "x": 110, "y": 65 }, { "x": 150, "y": 80 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [40.416, -3.703], "price": 110 },
+          { "id": 2, "coords": [40.420, -3.680], "price": 180 }
+        ]
+      }
+    },
+    {
+      "cityId": "paris",
+      "cityName": "Paris",
+      "zones": ["Le Marais", "Montmartre", "Quartier Latin", "Champs-Élysées", "Bastille", "Saint-Germain"],
+      "kpis": {
+        "totalListings": 45000,
+        "avgPrice": 250,
+        "occupancyRate": 88.0,
+        "growthRate": "+2%",
+        "reviews": "120 k"
+      },
+      "alerts": [
+        "Jogos Olímpicos impulsionam preços em 40%.",
+        "Limite de 120 dias de aluguer anual atingido por muitos anfitriões."
+      ],
+      "charts": {
+        "occupancy": [15000, 18000, 22000, 28000, 35000, 40000, 42000, 38000, 35000, 30000, 20000, 25000],
+        "nights": [5000, 10000, 15000, 8000, 4000, 1000, 1000, 500, 500],
+        "topZonas": {
+          "labels": ["Montmartre", "Le Marais", "Bastille", "Latin", "Eiffel"],
+          "data": [5000, 4800, 3500, 3000, 2500]
+        },
+        "distribution": [30000, 12000, 1000, 2000],
+        "priceVsOccupancy": [
+           { "x": 150, "y": 90 }, { "x": 250, "y": 85 }, { "x": 400, "y": 70 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [48.856, 2.352], "price": 220 },
+          { "id": 2, "coords": [48.860, 2.340], "price": 300 }
+        ]
+      }
+    },
+    {
+      "cityId": "londres",
+      "cityName": "Londres",
+      "zones": ["Westminster", "Camden", "Soho", "Shoreditch", "Kensington", "Chelsea"],
+      "kpis": {
+        "totalListings": 60000,
+        "avgPrice": 230,
+        "occupancyRate": 75.2,
+        "growthRate": "+4%",
+        "reviews": "90 k"
+      },
+      "alerts": [
+        "Aumento significativo de listings profissionais.",
+        "Camden Town com ocupação máxima nos fins de semana."
+      ],
+      "charts": {
+        "occupancy": [30000, 32000, 35000, 40000, 45000, 50000, 55000, 52000, 48000, 42000, 38000, 40000],
+        "nights": [10000, 15000, 12000, 10000, 5000, 2000, 4000, 1000, 1000],
+        "topZonas": {
+          "labels": ["Westminster", "Camden", "Kensington", "Hackney", "Islington"],
+          "data": [8000, 6500, 5000, 4500, 4000]
+        },
+        "distribution": [35000, 20000, 2000, 3000],
+        "priceVsOccupancy": [
+           { "x": 100, "y": 60 }, { "x": 200, "y": 75 }, { "x": 350, "y": 80 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [51.507, -0.127], "price": 200 },
+          { "id": 2, "coords": [51.515, -0.140], "price": 250 }
+        ]
+      }
+    },
+    {
+      "cityId": "nova-iorque",
+      "cityName": "Nova Iorque",
+      "zones": ["Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island", "Harlem"],
+      "kpis": {
+        "totalListings": 15000,
+        "avgPrice": 310,
+        "occupancyRate": 92.0,
+        "growthRate": "-40%",
+        "reviews": "50 k"
+      },
+      "alerts": [
+        "Queda de 40% nas listings após lei 'Local Law 18'.",
+        "Aumento drástico de preços nos hotéis de Manhattan."
+      ],
+      "charts": {
+        "occupancy": [8000, 9000, 10000, 12000, 13000, 14000, 14500, 14000, 13500, 13000, 12000, 12500],
+        "nights": [500, 800, 1000, 2000, 3000, 2000, 4000, 1000, 700],
+        "topZonas": {
+          "labels": ["Brooklyn", "Queens", "Manhattan (Legal)", "Harlem", "Jersey City"],
+          "data": [5000, 3500, 2000, 1500, 1000]
+        },
+        "distribution": [4000, 10000, 500, 500],
+        "priceVsOccupancy": [
+           { "x": 180, "y": 95 }, { "x": 300, "y": 90 }, { "x": 500, "y": 85 }
+        ],
+        "mapListings": [
+          { "id": 1, "coords": [40.712, -74.006], "price": 320 },
+          { "id": 2, "coords": [40.678, -73.944], "price": 180 }
+        ]
+      }
+    }
+  ],
+  "casos": [
+    {
+      "cityId": "lisboa",
+      "cityName": "Lisboa",
+      "criticalZone": "Bairro Alto",
+      "alertType": "Hotéis Disfarçados",
+      "stats": {
+        "properties": "15 propriedades com >350 dias ocupação",
+        "revenue": "Receita est.: 120.000€",
+        "impact": "Menos 15 casas no mercado"
+      },
+      "zoneDetails": [
+        "Densidade: 1 AL por 3 edifícios",
+        "Queixas: +200%",
+        "Ação: Moratória"
+      ]
+    },
+    {
+      "cityId": "porto",
+      "cityName": "Porto",
+      "criticalZone": "Ribeira",
+      "alertType": "Prédios Fantasma",
+      "stats": {
+        "properties": "8 prédios inteiros",
+        "revenue": "Receita est.: 95.000€",
+        "impact": "Descaracterização"
+      },
+      "zoneDetails": [
+        "Densidade: 1 AL por 2 edifícios",
+        "Perda comércio: 40%",
+        "Ação: Fiscalização"
+      ]
+    },
+    {
+      "cityId": "madrid",
+      "cityName": "Madrid",
+      "criticalZone": "Lavapiés",
+      "alertType": "Fundos de Investimento",
+      "stats": {
+        "properties": "Quarteirões inteiros comprados",
+        "revenue": "Alta especulação",
+        "impact": "Expulsão de locais"
+      },
+      "zoneDetails": [
+        "Aumento de rendas",
+        "Protestos locais",
+        "Ação: Inspeções"
+      ]
+    },
+    {
+      "cityId": "paris",
+      "cityName": "Paris",
+      "criticalZone": "Le Marais",
+      "alertType": "Subarrendamento",
+      "stats": {
+        "properties": "Sem licença",
+        "revenue": "Fuga fiscal",
+        "impact": "Concorrência desleal"
+      },
+      "zoneDetails": [
+        "Caixas de chaves na rua",
+        "Sobrelotação",
+        "Ação: Multas pesadas"
+      ]
+    },
+    {
+      "cityId": "londres",
+      "cityName": "Londres",
+      "criticalZone": "Camden",
+      "alertType": "Regra 90 Dias",
+      "stats": {
+        "properties": "Violação do limite anual",
+        "revenue": "Operação ilegal",
+        "impact": "Sem habitação permanente"
+      },
+      "zoneDetails": [
+        "Festas ilegais",
+        "Degradação",
+        "Ação: Denúncias"
+      ]
+    },
+    {
+      "cityId": "nova-iorque",
+      "cityName": "Nova Iorque",
+      "criticalZone": "Brooklyn",
+      "alertType": "Mercado Negro",
+      "stats": {
+        "properties": "Ocultos em redes sociais",
+        "revenue": "Dinheiro vivo",
+        "impact": "Insegurança"
+      },
+      "zoneDetails": [
+        "Sem verificação",
+        "Fuga à lei",
+        "Ação: Caça aos anúncios"
+      ]
+    }
+  ],
+  "tendencias": [
+    {
+      "cityId": "lisboa",
+      "cityName": "Lisboa",
+      "up": [
+        "Alojamentos 'luxo acessível' (+25%)",
+        "Estadias longas (>30 dias)",
+        "Zonas periféricas emergentes (Cascais, Almada, Odivelas)"
+      ],
+      "down": [
+        "Alojamentos partilhados (-18%)",
+        "Zonas centrais saturadas (-12%)",
+        "Preços acima de 150€/noite (-9%)"
+      ]
+    },
+    {
+      "cityId": "porto",
+      "cityName": "Porto",
+      "up": ["Turismo de negócios (+15%)", "Reabilitação de edifícios", "Experiências locais"],
+      "down": ["Alojamento ilegal (-30%)", "Sazonalidade inverno (-5%)", "Estadias de 1 noite (-20%)"]
+    },
+    {
+      "cityId": "madrid",
+      "cityName": "Madrid",
+      "up": ["Apartamentos premium (+10%)", "Nómadas digitais", "Reservas última hora"],
+      "down": ["Oferta periferia (-15%)", "Hostels", "Cancelamentos"]
+    },
+    {
+      "cityId": "paris",
+      "cityName": "Paris",
+      "up": ["Jogos Olímpicos (+200%)", "Eco-friendly", "Romântico"],
+      "down": ["Verão (-40%)", "Grupos grandes", "Check-in presencial"]
+    },
+    {
+      "cityId": "londres",
+      "cityName": "Londres",
+      "up": ["Workation", "Zonas leste", "Self check-in"],
+      "down": ["Estadias > 90 dias", "Quartos sem WC", "Época baixa"]
+    },
+    {
+      "cityId": "nova-iorque",
+      "cityName": "Nova Iorque",
+      "up": ["Hotéis tradicionais (+30%)", "Médio prazo", "Jersey City"],
+      "down": ["Curta duração (-80%)", "Manhattan", "Preços baixos"]
+    }
+  ],
+
+  "analiseTemporal": [
+    {
+      "cityId": "lisboa",
+      "cityName": "Lisboa",
+      "data": {
+        "price": [95, 100, 110, 125, 140, 150, 160, 155, 145, 130, 110, 120],
+        "occupancy": [45, 50, 60, 70, 75, 85, 90, 88, 80, 70, 60, 65],
+        "listings": [22000, 22100, 22300, 22500, 23000, 23500, 24000, 24100, 23900, 23500, 23000, 23200],
+        "revenue": [38, 52, 48, 61, 80, 63, 72, 85, 68, 58, 51, 76]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite (€)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    },
+    {
+      "cityId": "porto",
+      "cityName": "Porto",
+      "data": {
+        "price": [70, 75, 80, 90, 100, 110, 120, 115, 105, 95, 80, 85],
+        "occupancy": [40, 45, 55, 65, 70, 80, 85, 83, 75, 65, 55, 60],
+        "listings": [9000, 9100, 9200, 9300, 9500, 9800, 10000, 10100, 9900, 9700, 9500, 9600],
+        "revenue": [25, 35, 30, 45, 55, 48, 60, 70, 50, 40, 35, 58]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite (€)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    },
+    {
+      "cityId": "madrid",
+      "cityName": "Madrid",
+      "data": {
+        "price": [85, 90, 100, 115, 130, 140, 135, 125, 120, 110, 95, 100],
+        "occupancy": [50, 55, 65, 75, 80, 85, 70, 65, 80, 75, 60, 65],
+        "listings": [16000, 16200, 16500, 16800, 17000, 17200, 17100, 16900, 17300, 17500, 17400, 17600],
+        "revenue": [40, 45, 55, 65, 75, 70, 60, 55, 70, 65, 50, 60]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite (€)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    },
+    {
+      "cityId": "paris",
+      "cityName": "Paris",
+      "data": {
+        "price": [150, 160, 180, 200, 220, 250, 300, 280, 240, 210, 180, 200],
+        "occupancy": [60, 65, 75, 85, 90, 95, 98, 95, 85, 80, 70, 75],
+        "listings": [42000, 42500, 43000, 44000, 44500, 45000, 46000, 45500, 44000, 43500, 43000, 44000],
+        "revenue": [80, 95, 110, 130, 150, 180, 210, 190, 160, 140, 100, 120]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite (€)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    },
+    {
+      "cityId": "londres",
+      "cityName": "Londres",
+      "data": {
+        "price": [130, 135, 145, 160, 180, 200, 220, 210, 190, 170, 150, 160],
+        "occupancy": [55, 60, 70, 75, 80, 88, 92, 90, 82, 75, 65, 70],
+        "listings": [55000, 55500, 56000, 57000, 58000, 59000, 60000, 59500, 58000, 57500, 56000, 57000],
+        "revenue": [70, 85, 95, 110, 130, 150, 170, 160, 140, 120, 90, 100]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite (£ convertido €)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    },
+    {
+      "cityId": "nova-iorque",
+      "cityName": "Nova Iorque",
+      "data": {
+        "price": [180, 190, 210, 240, 280, 320, 350, 330, 290, 260, 220, 250],
+        "occupancy": [40, 45, 55, 65, 75, 85, 90, 85, 70, 60, 50, 65],
+        "listings": [18000, 17500, 17000, 16500, 16000, 15500, 15000, 14800, 14500, 14200, 14000, 14500],
+        "revenue": [60, 75, 90, 110, 140, 170, 190, 175, 130, 100, 80, 110]
+      },
+      "description": {
+        "price": "Evolução do Preço Médio por Noite ($ convertido €)",
+        "occupancy": "Taxa de Ocupação Mensal (%)",
+        "listings": "Número Total de Alojamentos Ativos",
+        "revenue": "Receita Total Estimada 2024 (Milhões €)"
+      }
+    }
+  ]
+}
